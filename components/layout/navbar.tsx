@@ -7,7 +7,7 @@
 import { ThemeToggle } from "@/components/theme/theme-toggle";
 import Link from "next/link";
 
-const APP_TITLE = "Dashboard" as const;
+const APP_TITLE = "Mi Escuela" as const;
 
 /**
  * # Barra de navegación principal de la aplicación.
